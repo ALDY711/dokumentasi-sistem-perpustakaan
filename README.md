@@ -673,3 +673,6 @@ Untuk pertanyaan atau bantuan lebih lanjut, silakan hubungi pengembang.
 ---
 
 *Dokumentasi ini dibuat pada: 19 Januari 2026*
+
+
+Firzy
